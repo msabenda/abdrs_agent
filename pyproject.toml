@@ -1,0 +1,27 @@
+# abdrs-agent/pyproject.toml
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abdrs-agent"
+version = "1.0.0"
+description = "Automated Backup & Data Recovery System Agent"
+authors = [{ name = "Your Name", email = "you@company.com" }]
+requires-python = ">=3.10"
+license = {text = "Proprietary"}
+
+dependencies = [
+    "httpx",
+    "pydantic",
+    "PyYAML",
+    "cryptography",
+    "zstandard",
+    "pyinotify",
+    "rich",
+    "psutil",
+    "setproctitle"
+]
+
+[project.scripts]
+abdrs-agent = "abdrs_agent.__main__:main"
